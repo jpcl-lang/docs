@@ -2,7 +2,7 @@
 
 # JPCL documentation
 
-Source for **<https://jpcl.has-a.wiki>**, built with
+Source for **<https://jpcl.is-a.wiki>**, built with
 [Astro Starlight](https://starlight.astro.build).
 
 The libraries live in [`jpcl-lang/jpcl`](https://github.com/jpcl-lang/jpcl).
